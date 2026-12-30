@@ -1,0 +1,6 @@
+terraform-provider-cryptkeeper
+.terraform/
+*.tfstate
+*.tfstate.*
+*.pem
+*.key
